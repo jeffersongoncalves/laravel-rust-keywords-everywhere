@@ -2,6 +2,10 @@
 
 # Laravel Rust Keywords Everywhere
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-rust-keywords-everywhere?style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-keywords-everywhere/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-rust-keywords-everywhere/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-rust-keywords-everywhere/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-rust-keywords-everywhere?style=flat-square)](LICENSE.md)
+
 [Keywords Everywhere](https://keywordseverywhere.com/) API v1 client for [Laravel for Rust](https://laravel.com/rust): keyword data (volume, CPC, competition), related and "people also search for" keywords, domain and URL keywords, traffic and backlinks, credits, countries and currencies.
 
 Rust port of [jeffersongoncalves/laravel-keywords-everywhere](https://github.com/jeffersongoncalves/laravel-keywords-everywhere). Country, currency and data source travel together as a `Market` (default `us` / `USD` / `gkp`). The PHP package throws on a failed call; here it's an `Err`.
