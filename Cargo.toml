@@ -1,5 +1,5 @@
 [package]
-name = "laravel-rust-keywords-everywhere"
+name = "jeffersongoncalves-laravel-rust-keywords-everywhere"
 version = "0.1.0"
 edition = "2024"
 rust-version = "1.99"
@@ -7,6 +7,9 @@ description = "Keywords Everywhere API v1 client for Laravel for Rust: keyword d
 license = "MIT"
 repository = "https://github.com/jeffersongoncalves/laravel-rust-keywords-everywhere"
 keywords = ["laravel", "keywords-everywhere", "seo", "keywords", "api-client"]
+
+[lib]
+name = "laravel_rust_keywords_everywhere"
 
 [dependencies]
 laravel-rust = { version = "0.2.0", default-features = false }

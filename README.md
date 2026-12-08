@@ -16,7 +16,7 @@ Rust port of [jeffersongoncalves/laravel-keywords-everywhere](https://github.com
 
 ```toml
 [dependencies]
-laravel-rust-keywords-everywhere = "0.1"
+jeffersongoncalves-laravel-rust-keywords-everywhere = "0.1"
 ```
 
 ```rust
